@@ -50,6 +50,7 @@ h3{
     height: 100vh;
 }
 #site {
+    panding: 15px;
     background-color: rgb(219, 251, 255);
     font-family: "cairo", sans-serif;
     font-size: 20px;
